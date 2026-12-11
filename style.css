@@ -1,0 +1,94 @@
+/* Reset dasar agar ukuran kotak lebih konsisten */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    background-color: #f4f6f9;
+    color: #1e293b;
+    line-height: 1.6;
+}
+
+/* Bagian judul pembuka */
+.hero {
+    text-align: center;
+    padding: 48px 20px 24px;
+}
+
+.hero h1 {
+    font-size: 2.2rem;
+    color: #0f172a;
+    margin-bottom: 8px;
+}
+
+.subtitle {
+    font-size: 1.05rem;
+    color: #475569;
+}
+
+/* Wadah utama di tengah layar */
+.container {
+    max-width: 820px;
+    width: 90%;
+    margin: 0 auto 48px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+/* Kartu bagian */
+.card {
+    background-color: #ffffff;
+    padding: 24px;
+    border-radius: 14px;
+    border: 1px solid #e2e8f0;
+    box-shadow: 0 4px 14px rgba(15, 23, 42, 0.04);
+}
+
+.card h2 {
+    font-size: 1.35rem;
+    color: #1d4ed8;
+    margin-bottom: 12px;
+}
+
+/* Daftar skill menyamping dan rapi */
+.skill-list {
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.skill-list li {
+    background-color: #eff6ff;
+    color: #1e40af;
+    padding: 8px 14px;
+    border-radius: 999px;
+    font-size: 0.95rem;
+    font-weight: 600;
+}
+
+/* Item proyek */
+.project-item h3 {
+    font-size: 1.1rem;
+    color: #0f172a;
+    margin-bottom: 6px;
+}
+
+.project-item p {
+    color: #475569;
+}
+
+/* Link kontak */
+a {
+    color: #1d4ed8;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+a:hover {
+    text-decoration: underline;
+}
